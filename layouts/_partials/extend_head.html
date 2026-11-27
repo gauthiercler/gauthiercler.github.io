@@ -1,0 +1,22 @@
+{{- /*
+  MathJax 3, same setup as Lil'Log. The goldmark passthrough extension
+  (hugo.toml) keeps $...$ / $$...$$ untouched by Markdown so MathJax can
+  typeset them in the browser. Loaded on single pages only (math = true).
+*/ -}}
+{{- if and .IsPage (.Param "math") }}
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      processEnvironments: true,
+      tags: 'ams'
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+{{- end }}

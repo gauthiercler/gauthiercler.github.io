@@ -1,0 +1,62 @@
+{{- /*
+  Publication list grouped by year, generated from data/publications.json
+  (itself generated from bibliography/publications.bib by scripts/bib2json.py).
+  The site author's name is highlighted in author lists.
+*/ -}}
+{{- $me := site.Params.author -}}
+{{- $year := "" -}}
+{{- $labels := dict "html" "HTML" "pdf" "PDF" "slides" "Slides" "code" "Code" "poster" "Poster" "video" "Video" -}}
+<div class="publications">
+{{- range $i, $p := hugo.Data.publications }}
+  {{- if ne $p.year $year }}
+    {{- if $year }}</ul>{{ end }}
+    <h2 class="pub-year" id="y{{ $p.year }}">{{ $p.year }}</h2>
+    <ul class="pub-list">
+    {{- $year = $p.year }}
+  {{- end }}
+  {{- $id := printf "pub-%d" $i }}
+  <li class="pub" id="{{ anchorize $p.key }}">
+    <div class="pub-title">
+      {{- with (or $p.links.html $p.url) -}}
+        <a href="{{ . }}" target="_blank" rel="noopener">{{ $p.title }}</a>
+      {{- else -}}{{ $p.title }}{{- end -}}
+    </div>
+    <div class="pub-authors">
+      {{- $names := slice -}}
+      {{- range $p.authors -}}
+        {{- $n := printf "%s %s" .first .last | strings.TrimSpace -}}
+        {{- if eq $n $me }}{{ $n = printf "<strong>%s</strong>" $n }}{{ end -}}
+        {{- $names = $names | append $n -}}
+      {{- end -}}
+      {{- delimit $names ", " ", and " | safeHTML -}}
+    </div>
+    <div class="pub-venue">
+      {{- with $p.venue }}<em>{{ . }}</em>, {{ end }}{{ $p.year }}
+    </div>
+    <div class="pub-links">
+      {{- range $k, $v := $p.links }}
+        <a class="pub-btn" href="{{ $v }}" target="_blank" rel="noopener">{{ index $labels $k | default $k }}</a>
+      {{- end }}
+      {{- with $p.abstract }}
+        <button type="button" class="pub-btn" aria-expanded="false" aria-controls="{{ $id }}-abs" data-pub-toggle>Abstract</button>
+      {{- end }}
+      <button type="button" class="pub-btn" aria-expanded="false" aria-controls="{{ $id }}-bib" data-pub-toggle>BibTeX</button>
+    </div>
+    {{- with $p.abstract }}
+    <div class="pub-panel pub-abstract" id="{{ $id }}-abs" hidden><p>{{ . }}</p></div>
+    {{- end }}
+    <div class="pub-panel pub-bibtex" id="{{ $id }}-bib" hidden><pre tabindex="0"><code>{{ $p.bibtex }}</code></pre></div>
+  </li>
+{{- end }}
+{{- if $year }}</ul>{{ end }}
+</div>
+<script>
+document.querySelectorAll('[data-pub-toggle]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    panel.hidden = open;
+  });
+});
+</script>

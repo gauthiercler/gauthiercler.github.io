@@ -1,0 +1,11 @@
+{{- /*
+  Side note (replaces distill's <aside>). Floats into the right margin on
+  wide screens, shown as an inline note otherwise.
+  Use the % form so the content is rendered as Markdown (math included):
+    {{% aside %}}Some *note* with $x$.{{% /aside %}}
+*/ -}}
+<aside class="sidenote">
+
+{{ .Inner | strings.TrimSpace }}
+
+</aside>

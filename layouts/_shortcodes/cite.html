@@ -1,0 +1,21 @@
+{{- /*
+  Inline author-year citation linking to the reference list.
+  Usage: {{< cite "key" >}} or {{< cite "key1" "key2" >}}
+  Entries come from data/bibliography/<bibliography>.json, where
+  <bibliography> is set in the post front matter.
+*/ -}}
+{{- $bibName := .Page.Param "bibliography" -}}
+{{- $bib := index hugo.Data.bibliography $bibName -}}
+{{- $out := slice -}}
+{{- range .Params -}}
+  {{- $e := and $bib (index $bib .) -}}
+  {{- if $e -}}
+    {{- $label := partial "bib-author-label.html" $e -}}
+    {{- $out = $out | append (printf `<a href="#ref-%s" class="cite" title="%s">%s %s</a>` (anchorize .) (htmlEscape $e.title) $label $e.year) -}}
+  {{- else -}}
+    {{- warnf "cite: unknown key %q in %s (bibliography %q)" . $.Page.File.Path $bibName -}}
+    {{- $out = $out | append (printf `<span class="cite cite-missing">%s?</span>` .) -}}
+  {{- end -}}
+{{- end -}}
+({{ delimit $out ", " | safeHTML }})
+{{- /* no trailing newline */ -}}

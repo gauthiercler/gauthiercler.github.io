@@ -1,0 +1,22 @@
+{{- /*
+  Lil'Log style meta line, used on the home page and posts:
+  "Date: July 31, 2026 | Estimated Reading Time: 12 min | Author: Gauthier Cler"
+  (overrides themes/PaperMod/layouts/_partials/post_meta.html)
+*/ -}}
+{{- $meta := slice -}}
+{{- if not .Date.IsZero -}}
+  {{- $meta = $meta | append (printf "<span title='%s'>Date: %s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default ":date_long" site.Params.DateFormat))) -}}
+{{- end -}}
+{{- if (.Param "ShowReadingTime") -}}
+  {{- /* Words of the Markdown source: rendered KaTeX markup would inflate .ReadingTime. */ -}}
+  {{- $minutes := math.Max 1 (math.Ceil (div (float (countwords .RawContent)) 220)) -}}
+  {{- $meta = $meta | append (printf "<span>Estimated Reading Time: %d min</span>" (int $minutes)) -}}
+{{- end -}}
+{{- if not (.Param "hideAuthor") -}}
+  {{- with (partial "author.html" .) -}}
+    {{- $meta = $meta | append (printf "<span>Author: %s</span>" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $meta -}}
+  {{- delimit . "&nbsp;|&nbsp;" | safeHTML -}}
+{{- end -}}

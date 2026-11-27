@@ -1,0 +1,8 @@
+{{- /* Short author label for an entry: "Chari et al.", "Choudary & Kuhn", "Cler" */ -}}
+{{- $a := .authors -}}
+{{- $n := len $a -}}
+{{- if eq $n 0 -}}Anon.
+{{- else if eq $n 1 -}}{{ (index $a 0).last }}
+{{- else if eq $n 2 -}}{{ (index $a 0).last }} &amp; {{ (index $a 1).last }}
+{{- else -}}{{ (index $a 0).last }} et al.
+{{- end -}}

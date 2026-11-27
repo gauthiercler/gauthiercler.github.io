@@ -1,0 +1,60 @@
+{
+  "goodfellow2015explainingharnessingadversarialexamples": {
+    "key": "goodfellow2015explainingharnessingadversarialexamples",
+    "type": "misc",
+    "title": "Explaining and Harnessing Adversarial Examples",
+    "authors": [
+      {
+        "first": "Ian J.",
+        "last": "Goodfellow"
+      },
+      {
+        "first": "Jonathon",
+        "last": "Shlens"
+      },
+      {
+        "first": "Christian",
+        "last": "Szegedy"
+      }
+    ],
+    "year": "2015",
+    "month": 0,
+    "venue": "arXiv:1412.6572",
+    "pages": "",
+    "url": "https://arxiv.org/abs/1412.6572",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{goodfellow2015explainingharnessingadversarialexamples,\n  title         = {Explaining and Harnessing Adversarial Examples},\n  author        = {Ian J. Goodfellow and Jonathon Shlens and Christian Szegedy},\n  year          = {2015},\n  eprint        = {1412.6572},\n  archiveprefix = {arXiv},\n  primaryclass  = {stat.ML},\n  url           = {https://arxiv.org/abs/1412.6572}\n}"
+  },
+  "kurakin2017adversarialexamplesphysicalworld": {
+    "key": "kurakin2017adversarialexamplesphysicalworld",
+    "type": "misc",
+    "title": "Adversarial examples in the physical world",
+    "authors": [
+      {
+        "first": "Alexey",
+        "last": "Kurakin"
+      },
+      {
+        "first": "Ian",
+        "last": "Goodfellow"
+      },
+      {
+        "first": "Samy",
+        "last": "Bengio"
+      }
+    ],
+    "year": "2017",
+    "month": 0,
+    "venue": "arXiv:1607.02533",
+    "pages": "",
+    "url": "https://arxiv.org/abs/1607.02533",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{kurakin2017adversarialexamplesphysicalworld,\n  title         = {Adversarial examples in the physical world},\n  author        = {Alexey Kurakin and Ian Goodfellow and Samy Bengio},\n  year          = {2017},\n  eprint        = {1607.02533},\n  archiveprefix = {arXiv},\n  primaryclass  = {cs.CV},\n  url           = {https://arxiv.org/abs/1607.02533}\n}"
+  }
+}

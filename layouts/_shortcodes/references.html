@@ -1,0 +1,42 @@
+{{- /*
+  Numbered reference list, Lil'Log style.
+  Lists every key cited with {{< cite >}} in this post, in order of first
+  appearance. {{< references all=true >}} lists the whole .bib file instead.
+*/ -}}
+{{- $bib := index hugo.Data.bibliography (.Page.Param "bibliography") -}}
+{{- $keys := slice -}}
+{{- if .Get "all" -}}
+  {{- range $k, $_ := $bib }}{{ $keys = $keys | append $k }}{{ end -}}
+{{- else -}}
+  {{- range findRESubmatch `\{\{[<%]\s*cite\s+(.*?)\s*[>%]\}\}` .Page.RawContent -1 -}}
+    {{- range findRESubmatch `"([^"]+)"` (index . 1) -1 -}}
+      {{- $k := index . 1 -}}
+      {{- if not (in $keys $k) }}{{ $keys = $keys | append $k }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<ol class="references">
+{{- range $keys }}
+  {{- with index $bib . }}
+  {{- $names := slice -}}
+  {{- range .authors }}{{ $names = $names | append (printf "%s %s" .first .last | strings.TrimSpace) }}{{ end -}}
+  {{- $n := len $names }}
+  <li id="ref-{{ anchorize .key }}">
+    <span class="ref-authors">
+    {{- if gt $n 3 -}}{{ index $names 0 }} et al.
+    {{- else if eq $n 3 -}}{{ index $names 0 }}, {{ index $names 1 }} &amp; {{ index $names 2 }}.
+    {{- else if eq $n 2 -}}{{ index $names 0 }} &amp; {{ index $names 1 }}.
+    {{- else if eq $n 1 -}}{{ index $names 0 }}.
+    {{- end -}}
+    </span>
+    {{ if .url -}}
+      <a class="ref-title" href="{{ .url }}" target="_blank" rel="noopener">“{{ .title }}”</a>
+    {{- else -}}
+      <span class="ref-title">“{{ .title }}”</span>
+    {{- end }}
+    {{- with .venue }} <em class="ref-venue">{{ . }}</em>{{ end }}
+    {{- with .year }} ({{ . }}){{ end }}.
+  </li>
+  {{- end }}
+{{- end }}
+</ol>

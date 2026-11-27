@@ -1,0 +1,132 @@
+baseURL = "https://gauthiercler.github.io/"
+locale = "en-US"
+title = "Gauthier Cler"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+enableEmoji = true
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 10
+
+[services.googleAnalytics]
+  ID = "G-YN278MYBMG"
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+# Lil'Log-style post URLs: /posts/2026-07-31-template-neural-networks-sca/
+[permalinks]
+  posts = "/posts/:contentbasename/"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"] # JSON feeds the search page
+
+[taxonomies]
+  tag = "tags"
+
+[params]
+  env = "production" # enables analytics, SEO meta, etc.
+  title = "Gauthier Cler"
+  description = "Some posts on topics I'm interested in."
+  keywords = ["blog", "side-channel", "machine learning", "security"]
+  author = "Gauthier Cler"
+  DateFormat = "January 2, 2006"
+  defaultTheme = "auto" # light / dark / auto
+  disableThemeToggle = false
+
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = false
+  UseHugoToc = true
+  ShowToc = true
+  TocOpen = false
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  hideFooter = false
+  comments = false
+  math = true # MathJax 3 on posts (layouts/_partials/extend_head.html)
+
+  # Shown in the "Citation" box at the end of each post
+  citationJournal = "gauthiercler.github.io"
+
+  [params.label]
+    text = "Gauthier Cler"
+
+  [params.homeInfoParams]
+    Title = "👋 Welcome"
+    Content = "Hi, this is Gauthier. Some posts on topics I'm interested in: side-channel attacks, machine learning and security."
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:gauthier.cler@gmail.com"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/gauthiercler"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "index.xml"
+
+  [params.assets]
+    disableHLJS = true
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/"
+  weight = 10
+[[menu.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 30
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 40
+[[menu.main]]
+  identifier = "publications"
+  name = "Publications"
+  url = "/publications/"
+  weight = 50
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 60
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true # allow raw HTML in posts
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [["\\[", "\\]"], ["$$", "$$"]]
+      inline = [["\\(", "\\)"], ["$", "$"]]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false

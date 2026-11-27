@@ -1,0 +1,24 @@
+{{- /* "Cited as" box with a BibTeX entry for the current post, Lil'Log style. */ -}}
+{{- $p := .Page -}}
+{{- $name := site.Params.author | default site.Title -}}
+{{- $parts := split $name " " -}}
+{{- $last := index $parts (sub (len $parts) 1) -}}
+{{- $first := delimit (first (sub (len $parts) 1) $parts) " " -}}
+{{- $author := cond (gt (len $parts) 1) (printf "%s, %s" $last $first) $name -}}
+{{- $key := $p.Params.citekey | default (printf "%s%d%s" (lower $last) $p.Date.Year (index (split (lower (anchorize $p.Title)) "-") 0)) -}}
+{{- $journal := site.Params.citationJournal | default site.Title -}}
+<div class="citation-box">
+<p>Please cite this work as:</p>
+<blockquote>
+{{ $author }}. ({{ $p.Date.Format "Jan 2006" }}). {{ $p.Title }}. <em>{{ site.Title }}</em>. <a href="{{ $p.Permalink }}">{{ $p.Permalink }}</a>.
+</blockquote>
+<p>Or</p>
+<pre tabindex="0"><code>@article{{ "{" }}{{ $key }},
+  title   = "{{ $p.Title }}",
+  author  = "{{ $author }}",
+  journal = "{{ $journal }}",
+  year    = "{{ $p.Date.Year }}",
+  month   = "{{ $p.Date.Format "Jan" }}",
+  url     = "{{ $p.Permalink }}"
+}</code></pre>
+</div>

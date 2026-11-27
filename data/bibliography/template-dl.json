@@ -1,0 +1,279 @@
+{
+  "cagli_cnn_augmentation": {
+    "key": "cagli_cnn_augmentation",
+    "type": "misc",
+    "title": "Convolutional Neural Networks with Data Augmentation against Jitter-Based Countermeasures – Profiling Attacks without Pre-Processing –",
+    "authors": [
+      {
+        "first": "Eleonora",
+        "last": "Cagli"
+      },
+      {
+        "first": "Cécile",
+        "last": "Dumas"
+      },
+      {
+        "first": "Emmanuel",
+        "last": "Prouff"
+      }
+    ],
+    "year": "2017",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2017/740",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2017/740",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{cagli_cnn_augmentation,\n  author       = {Eleonora Cagli and Cécile Dumas and Emmanuel Prouff},\n  title        = {Convolutional Neural Networks with Data Augmentation against Jitter-Based Countermeasures -- Profiling Attacks without Pre-Processing --},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2017/740},\n  year         = {2017},\n  url          = {https://eprint.iacr.org/2017/740}\n}"
+  },
+  "standaert_framework": {
+    "key": "standaert_framework",
+    "type": "inproceedings",
+    "title": "A Unified Framework for the Analysis of Side-Channel Key Recovery Attacks",
+    "authors": [
+      {
+        "first": "François-Xavier",
+        "last": "Standaert"
+      },
+      {
+        "first": "Tal G.",
+        "last": "Malkin"
+      },
+      {
+        "first": "Moti",
+        "last": "Yung"
+      }
+    ],
+    "year": "2009",
+    "month": 0,
+    "venue": "Advances in Cryptology - EUROCRYPT 2009",
+    "pages": "443–461",
+    "url": "",
+    "doi": "",
+    "abstract": "The fair evaluation and comparison of side-channel attacks and countermeasures has been a long standing open question, limiting further developments in the field. Motivated by this challenge, this work makes a step in this direction and proposes a framework for the analysis of cryptographic implementations that includes a theoretical model and an application methodology. The model is based on commonly accepted hypotheses about side-channels that computations give rise to. It allows quantifying the effect of practically relevant leakage functions with a combination of information theoretic and security metrics, measuring the quality of an implementation and the strength of an adversary, respectively. From a theoretical point of view, we demonstrate formal connections between these metrics and discuss their intuitive meaning. From a practical point of view, the model implies a unified methodology for the analysis of side-channel key recovery attacks. The proposed solution allows getting rid of most of the subjective parameters that were limiting previous specialized and often ad hoc approaches in the evaluation of physically observable devices. It typically determines the extent to which basic (but practically essential) questions such as “How to compare two implementations?” or “How to compare two side-channel adversaries?” can be answered in a sound fashion.",
+    "links": {},
+    "selected": false,
+    "bibtex": "@inproceedings{standaert_framework,\n  author    = {Standaert, Fran{\\c{c}}ois-Xavier and Malkin, Tal G. and Yung, Moti},\n  editor    = {Joux, Antoine},\n  title     = {A Unified Framework for the Analysis of Side-Channel Key Recovery Attacks},\n  booktitle = {Advances in Cryptology - EUROCRYPT 2009},\n  year      = {2009},\n  publisher = {Springer Berlin Heidelberg},\n  address   = {Berlin, Heidelberg},\n  pages     = {443--461},\n  isbn      = {978-3-642-01001-9}\n}"
+  },
+  "zaid_methodology": {
+    "key": "zaid_methodology",
+    "type": "article",
+    "title": "Methodology for Efficient CNN Architectures in Profiling Attacks",
+    "authors": [
+      {
+        "first": "Gabriel",
+        "last": "Zaid"
+      },
+      {
+        "first": "Lilian",
+        "last": "Bossuet"
+      },
+      {
+        "first": "Amaury",
+        "last": "Habrard"
+      },
+      {
+        "first": "Alexandre",
+        "last": "Venelli"
+      }
+    ],
+    "year": "2019",
+    "month": 11,
+    "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+    "pages": "1–36",
+    "url": "https://tches.iacr.org/index.php/TCHES/article/view/8391",
+    "doi": "10.13154/tches.v2020.i1.1-36",
+    "abstract": "The side-channel community recently investigated a new approach, based on deep learning, to significantly improve profiled attacks against embedded systems. Previous works have shown the benefit of using convolutional neural networks (CNN) to limit the effect of some countermeasures such as desynchronization. Compared with template attacks, deep learning techniques can deal with trace misalignment and the high dimensionality of the data. Pre-processing is no longer mandatory. However, the performance of attacks depends to a great extent on the choice of each hyperparameter used to configure a CNN architecture. Hence, we cannot perfectly harness the potential of deep neural networks without a clear understanding of the network’s inner-workings. To reduce this gap, we propose to clearly explain the role of each hyperparameters during the feature selection phase using some specific visualization techniques including Weight Visualization, Gradient Visualization and Heatmaps. By highlighting which features are retained by filters, heatmaps come in handy when a security evaluator tries to interpret and understand the efficiency of CNN. We propose a methodology for building efficient CNN architectures in terms of attack efficiency and network complexity, even in the presence of desynchronization. We evaluate our methodology using public datasets with and without desynchronization. In each case, our methodology outperforms the previous state-of-the-art CNN models while significantly reducing network complexity. Our networks are up to 25 times more efficient than previous state-of-the-art while their complexity is up to 31810 times smaller. Our results show that CNN networks do not need to be very complex to perform well in the side-channel context.",
+    "links": {},
+    "selected": false,
+    "bibtex": "@article{zaid_methodology,\n  title   = {Methodology for Efficient CNN Architectures in Profiling Attacks},\n  volume  = {2020},\n  url     = {https://tches.iacr.org/index.php/TCHES/article/view/8391},\n  doi     = {10.13154/tches.v2020.i1.1-36},\n  number  = {1},\n  journal = {IACR Transactions on Cryptographic Hardware and Embedded Systems},\n  author  = {Zaid, Gabriel and Bossuet, Lilian and Habrard, Amaury and Venelli, Alexandre},\n  year    = {2019},\n  month   = {Nov.},\n  pages   = {1–36}\n}"
+  },
+  "chari_template": {
+    "key": "chari_template",
+    "type": "inproceedings",
+    "title": "Template Attacks",
+    "authors": [
+      {
+        "first": "Suresh",
+        "last": "Chari"
+      },
+      {
+        "first": "Josyula R.",
+        "last": "Rao"
+      },
+      {
+        "first": "Pankaj",
+        "last": "Rohatgi"
+      }
+    ],
+    "year": "2003",
+    "month": 0,
+    "venue": "Cryptographic Hardware and Embedded Systems - CHES 2002",
+    "pages": "13–28",
+    "url": "",
+    "doi": "",
+    "abstract": "We present template attacks, the strongest form of side channel attack possible in an information theoretic sense. These attacks can break implementations and countermeasures whose security is dependent on the assumption that an adversary cannot obtain more than one or a limited number of side channel samples. They require that an adversary has access to an identical experimental device that he can program to his choosing. The success of these attacks in such constraining situations is due manner in which noise within each sample is handled. In contrast to previous approaches which viewed noise as a hindrance that had to be reduced or eliminated, our approach focuses on precisely modeling noise, and using this to fully extract information present in a single sample. We describe in detail how an implementation of RC4, not amenable to techniques such as SPA and DPA, can easily be broken using template attacks with a single sample. Other applications include attacks on certain DES implementations which use DPA-resistant hardware and certain SSL accelerators which can be attacked by monitoring electromagnetic emanations from an RSA operation even from distances of fifteen feet.",
+    "links": {},
+    "selected": false,
+    "bibtex": "@inproceedings{chari_template,\n  author    = {Chari, Suresh and Rao, Josyula R. and Rohatgi, Pankaj},\n  editor    = {Kaliski, Burton S. and Ko{\\c{c}}, {\\c{c}}etin K. and Paar, Christof},\n  title     = {Template Attacks},\n  booktitle = {Cryptographic Hardware and Embedded Systems - CHES 2002},\n  year      = {2003},\n  publisher = {Springer Berlin Heidelberg},\n  address   = {Berlin, Heidelberg},\n  pages     = {13--28},\n  isbn      = {978-3-540-36400-9}\n}"
+  },
+  "choudary_lda": {
+    "key": "choudary_lda",
+    "type": "misc",
+    "title": "Efficient Template Attacks",
+    "authors": [
+      {
+        "first": "Omar",
+        "last": "Choudary"
+      },
+      {
+        "first": "Markus G.",
+        "last": "Kuhn"
+      }
+    ],
+    "year": "2013",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2013/770",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2013/770",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{choudary_lda,\n  author       = {Omar Choudary and Markus G. Kuhn},\n  title        = {Efficient Template Attacks},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2013/770},\n  year         = {2013},\n  url          = {https://eprint.iacr.org/2013/770}\n}"
+  },
+  "bashin_portability": {
+    "key": "bashin_portability",
+    "type": "misc",
+    "title": "Mind the Portability: A Warriors Guide through Realistic Profiled Side-channel Analysis",
+    "authors": [
+      {
+        "first": "Shivam",
+        "last": "Bhasin"
+      },
+      {
+        "first": "Anupam",
+        "last": "Chattopadhyay"
+      },
+      {
+        "first": "Annelie",
+        "last": "Heuser"
+      },
+      {
+        "first": "Dirmanto",
+        "last": "Jap"
+      },
+      {
+        "first": "Stjepan",
+        "last": "Picek"
+      },
+      {
+        "first": "Ritu Ranjan",
+        "last": "Shrivastwa"
+      }
+    ],
+    "year": "2019",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2019/661",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2019/661",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{bashin_portability,\n  author       = {Shivam Bhasin and Anupam Chattopadhyay and Annelie Heuser and Dirmanto Jap and Stjepan Picek and Ritu Ranjan Shrivastwa},\n  title        = {Mind the Portability: A Warriors Guide through Realistic Profiled Side-channel Analysis},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2019/661},\n  year         = {2019},\n  url          = {https://eprint.iacr.org/2019/661}\n}"
+  },
+  "choudary_portability": {
+    "key": "choudary_portability",
+    "type": "misc",
+    "title": "Template Attacks on Different Devices",
+    "authors": [
+      {
+        "first": "Omar",
+        "last": "Choudary"
+      },
+      {
+        "first": "Markus G.",
+        "last": "Kuhn"
+      }
+    ],
+    "year": "2014",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2014/459",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2014/459",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{choudary_portability,\n  author       = {Omar Choudary and Markus G. Kuhn},\n  title        = {Template Attacks on Different Devices},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2014/459},\n  year         = {2014},\n  url          = {https://eprint.iacr.org/2014/459}\n}"
+  },
+  "masure_gradient": {
+    "key": "masure_gradient",
+    "type": "misc",
+    "title": "Gradient Visualization for General Characterization in Profiling Attacks",
+    "authors": [
+      {
+        "first": "Loïc",
+        "last": "Masure"
+      },
+      {
+        "first": "Cécile",
+        "last": "Dumas"
+      },
+      {
+        "first": "Emmanuel",
+        "last": "Prouff"
+      }
+    ],
+    "year": "2018",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2018/1196",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2018/1196",
+    "doi": "10.1007/978-3-030-16350-1_9",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{masure_gradient,\n  author       = {Loïc Masure and Cécile Dumas and Emmanuel Prouff},\n  title        = {Gradient Visualization for General Characterization in Profiling Attacks},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2018/1196},\n  year         = {2018},\n  doi          = {10.1007/978-3-030-16350-1_9},\n  url          = {https://eprint.iacr.org/2018/1196}\n}"
+  },
+  "zaid_rankinf_loss": {
+    "key": "zaid_rankinf_loss",
+    "type": "misc",
+    "title": "Ranking Loss: Maximizing the Success Rate in Deep Learning Side-Channel Analysis",
+    "authors": [
+      {
+        "first": "Gabriel",
+        "last": "Zaid"
+      },
+      {
+        "first": "Lilian",
+        "last": "Bossuet"
+      },
+      {
+        "first": "François",
+        "last": "Dassance"
+      },
+      {
+        "first": "Amaury",
+        "last": "Habrard"
+      },
+      {
+        "first": "Alexandre",
+        "last": "Venelli"
+      }
+    ],
+    "year": "2020",
+    "month": 0,
+    "venue": "Cryptology ePrint Archive, Paper 2020/872",
+    "pages": "",
+    "url": "https://eprint.iacr.org/2020/872",
+    "doi": "",
+    "abstract": "",
+    "links": {},
+    "selected": false,
+    "bibtex": "@misc{zaid_rankinf_loss,\n  author       = {Gabriel Zaid and Lilian Bossuet and François Dassance and Amaury Habrard and Alexandre Venelli},\n  title        = {Ranking Loss: Maximizing the Success Rate in Deep Learning Side-Channel Analysis},\n  howpublished = {Cryptology {ePrint} Archive, Paper 2020/872},\n  year         = {2020},\n  url          = {https://eprint.iacr.org/2020/872}\n}"
+  }
+}
