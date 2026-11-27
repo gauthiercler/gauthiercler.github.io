@@ -62,8 +62,7 @@ buildFuture = false
     text = "Gauthier Cler"
 
   [params.homeInfoParams]
-    Title = "Welcome"
-    Content = "ome posts on topics I'm interested in: side-channel attacks, machine learning and security."
+    Title = "Some posts on topics I'm interested in."
 
   [[params.socialIcons]]
     name = "email"
