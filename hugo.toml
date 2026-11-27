@@ -39,8 +39,8 @@ buildFuture = false
   disableThemeToggle = false
 
   ShowReadingTime = true
-  ShowShareButtons = true
-  ShowPostNavLinks = true
+  ShowShareButtons = false
+  ShowPostNavLinks = false
   ShowBreadCrumbs = false
   ShowCodeCopyButtons = true
   ShowWordCount = false
@@ -62,8 +62,8 @@ buildFuture = false
     text = "Gauthier Cler"
 
   [params.homeInfoParams]
-    Title = "👋 Welcome"
-    Content = "Hi, this is Gauthier. Some posts on topics I'm interested in: side-channel attacks, machine learning and security."
+    Title = "Welcome"
+    Content = "ome posts on topics I'm interested in: side-channel attacks, machine learning and security."
 
   [[params.socialIcons]]
     name = "email"
@@ -71,9 +71,6 @@ buildFuture = false
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/gauthiercler"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "index.xml"
 
   [params.assets]
     disableHLJS = true
