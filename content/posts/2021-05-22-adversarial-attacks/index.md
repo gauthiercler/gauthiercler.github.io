@@ -10,7 +10,7 @@ aliases: ["/blog/2021/adversarial-attacks/"]
 
 Adversarial attacks on machine learning is a wide domain of interest. In this first, we cover white box adversarial attacks using the gradient sign method. In a white box setting, the attacker has access to all the information used for training the model, its weights and parameters, along the used datasets for training.
 
-### FGSM
+## FGSM
 
 The Fast Gradient Sign Method (FGSM) is a straightforward approach proposed in {{< cite "goodfellow2015explainingharnessingadversarialexamples" >}} to generate adversarial sample from a trained model. Given the model parameters $\boldsymbol{\theta}$, some input samples $\boldsymbol{x}$ and associated ground truth label $y$, the general objective that the model aims at minimizing during training is defined as:
 
@@ -54,7 +54,7 @@ $$
 
 with $\boldsymbol{x'}_{0} = \boldsymbol{x}$. This latter approach is more effective than the former one step generation as it produce smaller perturbations and is less destructive.
 
-### Adversarial training
+## Adversarial training
 
 This adversarial generation method can also be used as a regularization for training more robust models. In its simplest way, adversarial training can be formulated as:
 
