@@ -24,7 +24,7 @@
     "url": "https://link.springer.com/chapter/10.1007/978-3-032-01405-4_23",
     "doi": "",
     "abstract": "",
-    "links": {
+    "links": { 
     },
     "selected": false,
     "bibtex": "@inproceedings{Cler_Ordas_Maurine,\n  title     = {Improving Leakage Exploitability in Horizontal Side Channel Attacks through Anomaly Mitigation with Unsupervised Neural Networks},\n  author    = {Cler, Gauthier and Ordas, Sebastien and Maurine, Philippe},\n  booktitle = {CASCADE},\n  year      = {2025}\n}"
